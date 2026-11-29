@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="https://buymeacoffee.com/saddiqr97z"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+</p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/isaddiq/ifcusd/main/website/docs/assets/logo.svg" alt="IfcUSD logo" width="96">
 </p>
